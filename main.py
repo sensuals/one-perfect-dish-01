@@ -20,32 +20,42 @@ against the six rivals that still beat that version added
 a test-fry salt correction, a slump fix, matah sliced
 during the chill, a mid-grill baste, doneness cues paired
 with the 74C centre, and a bite-first closing line.
+
+R2 revision: two fresh judges split between a correction
+maximal variant and a baste/prose variant, each beating the
+submitted text in both orders. The decider locked their
+hybrid: the correction chain mapped by taste (flat to salt,
+harsh to sugar, bitter paste off the heat), a crack fix,
+matah oil split 15ml brush and 30ml pour so the pour keeps
+its sizzle, the probe aimed mid-meat, an explicit matah
+assembly, a timed desiccated soak, an honest 75 minute
+header and a start-rice cue inside the chill.
 """
 
 from pathlib import Path
 
 ENTRY = (
-    "Sate Lilit Ayam Bali (serves 4, 65 min)\n"
+    "Sate Lilit Ayam Bali (for 4, 75m)\n"
     "500g chicken thigh mince; 100g grated coconut (80g "
-    "desiccated soaked+squeezed); 60ml coconut milk; 1 egg "
-    "yolk; 15 lemongrass.\n"
-    "Base genep: 6 shallots, 4 garlic, 3 red chilli, 2cm ea "
+    "desiccated soak 10m+squeeze); 60ml coconut milk; 1 yolk.\n"
+    "Base genep: 6 shallot, 4 garlic, 3 chilli, 2cm ea "
     "turmeric/galangal/ginger/kencur, 2 lemongrass white, 4 "
-    "candlenuts, 1 tsp ea shrimp paste/coriander/salt; 1 tbsp "
-    "palm sugar.\n"
-    "Matah: 5 shallots, 3 bird's-eye chilli, 1 lemongrass "
-    "white, 2 lime leaves, thin-sliced; 2 tbsp coconut oil, 1 "
-    "tsp lime juice, 1/2 tsp salt.\n"
-    "Blend coarse+2 tbsp water; fry 1 tbsp oil 5 min deep "
-    "orange. Cool 5; knead paste+chicken mix sticky. Fry 1 tsp; "
-    "taste, fix salt/sugar 1/4 tsp. Chill 20; slice matah, "
-    "trim+bruise 12 stalks 15cm.\n"
-    "Wet hands: 70g, 9cm, sealed, no cracks (dry? +1 tsp milk; "
-    "slumps? +10 chill). Grill med-high 8 min, turn q2, baste 1 "
-    "tsp matah oil at 4: char-flecked, firm, juices clear, "
-    "probe centre 74C. Rest 3; heat matah oil shimmering, pour: "
-    "must sizzle. Serve with rice: eat off stalk, crisp edge, "
-    "juicy middle, raw shallot heat."
+    "candlenut, 1tsp ea terasi/coriander/salt; 1tbsp palm "
+    "sugar.\n"
+    "Matah: 5 shallot, 3 bird's-eye, 1 lemongrass white, 2 "
+    "lime leaf; 45ml coconut oil (15 brush/30 pour), 1tsp "
+    "lime juice, 1/2tsp salt.\n"
+    "Blend coarse+2tbsp water; fry 1tbsp oil 5m deep orange "
+    "(bitter? off heat 10s, +1/2tsp sugar). Cool 5; knead in "
+    "sticky. Test-fry 1tsp: flat +1/4tsp salt; harsh +1/2tsp "
+    "sugar. Chill 20 (start rice; slice matah thin, "
+    "trim+bruise 12 of 15 stalks 15cm).\n"
+    "Wet hands 70g, 9cm, no cracks (cracks? +1tsp milk, knead "
+    "1m; slumps? +10 chill). Grill med-high 8m q2m, brush "
+    "7+8ml 4/6m: firm to press, juices clear, probe mid-meat "
+    "74C. Rest 3; heat 30ml shimmering; toss matah+salt+lime, "
+    "pour: sizzle, edges translucent; toss. Off stalk: crisp "
+    "edge, juicy middle, shallot heat."
 )
 OUTPUT = Path("/output/entry.txt")
 
